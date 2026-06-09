@@ -1,0 +1,41 @@
+a_title,a_description,a_category,b_title,b_description,b_category,duplicate
+"Samsung Neo QLED 4K TV 55-inch","Quantum Mini-LED 4K smart TV with HDR and built-in streaming, 55-inch.",ELECTRONICS,"Samsung 55-inch Neo QLED 4K smart television","55-inch 4K QLED TV with quantum mini-LED, HDR and streaming apps.",ELECTRONICS,true
+"LG OLED evo C4 TV 65-inch","Self-lit OLED 4K TV with 120Hz refresh and Dolby Vision, 65-inch.",ELECTRONICS,"LG C4 65-inch OLED evo 4K television","65-inch LG C4 OLED evo TV, 120Hz, Dolby Vision.",ELECTRONICS,true
+"Dell XPS 13 Laptop 16GB RAM","Ultraportable laptop with Intel Core Ultra and 16GB memory.",COMPUTERS,"Dell XPS 13 ultrabook with 16 GB memory","Thin and light Dell XPS 13 laptop, Intel Core Ultra, 16 GB RAM.",COMPUTERS,true
+"Apple MacBook Air 512GB","Fanless laptop with M-series chip and 512GB SSD.",COMPUTERS,"Apple MacBook Air laptop 512 GB SSD","MacBook Air with Apple silicon and 512 GB storage.",COMPUTERS,true
+"Apple iPhone 15 Pro 256GB","Titanium smartphone with A17 Pro chip, 256GB storage.",MOBILE_DEVICES,"iPhone 15 Pro by Apple 256 GB","Apple iPhone 15 Pro, A17 Pro, titanium, 256 gigabytes.",MOBILE_DEVICES,true
+"Samsung Galaxy S24 Ultra 512GB","Flagship phone with S Pen and Snapdragon 8 Gen 3, 512GB.",MOBILE_DEVICES,"Galaxy S24 Ultra 512 GB Samsung flagship","Samsung Galaxy S24 Ultra with S Pen, Snapdragon 8 Gen 3, 512 GB.",MOBILE_DEVICES,true
+"Sony WH-1000XM5 Headphones","Over-ear wireless noise-cancelling headphones, 30h battery.",AUDIO,"Sony WH-1000XM5 wireless noise cancelling headphones","Wireless over-ear ANC headphones by Sony with 30 hour battery.",AUDIO,true
+"Bose QuietComfort Ultra Headphones","Noise-cancelling headphones with immersive spatial audio.",AUDIO,"Bose QC Ultra over-ear noise cancelling headphones","Bose QuietComfort Ultra wireless headphones with spatial audio.",AUDIO,true
+"Nintendo Switch OLED Console","Hybrid console with 7-inch OLED screen and dock.",GAMING,"Nintendo Switch OLED model console with dock","Nintendo Switch OLED handheld console, 7-inch screen, includes dock.",GAMING,true
+"Sony PlayStation 5 Console","Next-gen console with ultra-high-speed SSD and DualSense.",GAMING,"PS5 console by Sony with DualSense controller","Sony PlayStation 5 next-generation console, fast SSD, DualSense.",GAMING,true
+"Sony Alpha A7 IV Camera","Full-frame mirrorless camera with 33MP sensor.",PHOTOGRAPHY,"Sony A7 IV full-frame mirrorless camera","Sony Alpha 7 IV mirrorless camera, 33 megapixel full-frame sensor.",PHOTOGRAPHY,true
+"GoPro HERO12 Black","5.3K waterproof action camera with HyperSmooth stabilization.",PHOTOGRAPHY,"GoPro HERO 12 Black action camera","Waterproof GoPro HERO12 Black, 5.3K video, HyperSmooth.",PHOTOGRAPHY,true
+"Apple Watch Series 9 44mm","Smartwatch with always-on Retina display and ECG, 44mm.",WEARABLES,"Apple Watch Series 9 44 mm smartwatch","Apple Watch Series 9, 44mm, always-on display, ECG.",WEARABLES,true
+"Dyson V15 Vacuum","Cordless stick vacuum with laser dust detection.",HOME_APPLIANCES,"Dyson V15 cordless stick vacuum cleaner","Dyson V15 cordless vacuum with laser dust detection.",HOME_APPLIANCES,true
+"Anker Power Bank 20000mAh","High-capacity portable charger with fast output, 20000mAh.",ACCESSORIES,"Anker 20000 mAh portable charger power bank","Anker portable power bank, 20000mAh, fast charging.",ACCESSORIES,true
+"Levi's 501 Jeans","Original straight-fit denim jeans.",CLOTHING,"Levi's 501 original straight fit denim jeans","Levis 501 jeans, original straight fit denim.",CLOTHING,true
+"Lavazza Espresso Coffee Beans 1kg","Medium-roast whole-bean Italian espresso, 1kg.",GROCERY,"Lavazza whole-bean espresso coffee 1 kilogram","Lavazza Italian espresso whole beans, medium roast, 1 kg.",GROCERY,true
+"LEGO City Building Set","Buildable brick play set with minifigures.",TOYS,"LEGO City brick building playset","LEGO City construction set with bricks and minifigures.",TOYS,true
+"Trek Mountain Bike","Hardtail mountain bike with hydraulic disc brakes.",SPORTS_OUTDOORS,"Trek hardtail mountain bicycle with disc brakes","Trek mountain bike, hardtail frame, hydraulic disc brakes.",SPORTS_OUTDOORS,true
+"DK Illustrated Cookbook","Step-by-step cookbook with photography.",BOOKS_MEDIA,"DK step-by-step illustrated cookbook","Illustrated DK cookbook with step by step photo recipes.",BOOKS_MEDIA,true
+"Apple iPhone 15 Pro 256GB","Titanium smartphone with A17 Pro chip, 256GB storage.",MOBILE_DEVICES,"Apple iPhone 15 Pro Max 256GB","Larger iPhone 15 Pro Max, A17 Pro, titanium, 256GB.",MOBILE_DEVICES,false
+"Apple iPhone 15 Pro","Apple flagship phone with A17 Pro chip and titanium frame.",MOBILE_DEVICES,"Apple iPhone 14 Pro","Previous-generation iPhone 14 Pro with A16 Bionic chip.",MOBILE_DEVICES,false
+"Sony WH-1000XM5 Headphones","Over-ear wireless noise-cancelling headphones, 30h battery.",AUDIO,"Sony WH-1000XM4 Headphones","Previous-generation Sony WH-1000XM4 noise cancelling headphones.",AUDIO,false
+"Bose QuietComfort Ultra Headphones","Noise-cancelling headphones with immersive spatial audio.",AUDIO,"Sony WH-1000XM5 Headphones","Over-ear wireless noise-cancelling headphones by Sony.",AUDIO,false
+"Dell XPS 13 Laptop","Ultraportable 13-inch laptop with Intel Core Ultra.",COMPUTERS,"Dell XPS 15 Laptop","Larger 15-inch Dell XPS laptop with discrete graphics.",COMPUTERS,false
+"Apple MacBook Air","Fanless ultraportable laptop with Apple silicon.",COMPUTERS,"Apple MacBook Pro","Higher-performance MacBook Pro with active cooling and Pro chip.",COMPUTERS,false
+"Sony Alpha A7 IV Camera","Full-frame mirrorless camera with 33MP sensor.",PHOTOGRAPHY,"Canon EOS R6 Camera","Canon full-frame mirrorless camera with in-body stabilization.",PHOTOGRAPHY,false
+"Sony PlayStation 5 Console","Next-gen console with ultra-high-speed SSD and DualSense.",GAMING,"Microsoft Xbox Series X Console","4K 120fps Xbox console with 1TB SSD.",GAMING,false
+"Samsung Neo QLED 4K TV","Quantum Mini-LED 4K smart TV with HDR.",ELECTRONICS,"LG OLED evo C4 TV","Self-lit OLED 4K TV with Dolby Vision.",ELECTRONICS,false
+"Apple Watch Series 9","Smartwatch with always-on Retina display and ECG.",WEARABLES,"Samsung Galaxy Watch 6","Wear OS smartwatch with body composition sensor.",WEARABLES,false
+"LEGO City Building Set","Buildable brick city play set with minifigures.",TOYS,"LEGO Star Wars Building Set","LEGO Star Wars themed brick set with spaceship and figures.",TOYS,false
+"Nike Air Sneakers","Cushioned lifestyle sneakers.",CLOTHING,"Levi's 501 Jeans","Original straight-fit denim jeans.",CLOTHING,false
+"Sony WH-1000XM5 Headphones","Over-ear wireless noise-cancelling headphones.",AUDIO,"Lavazza Espresso Coffee Beans 1kg","Medium-roast whole-bean Italian espresso, 1kg.",GROCERY,false
+"Apple iPhone 15 Pro","Titanium smartphone with A17 Pro chip.",MOBILE_DEVICES,"Dyson V15 Vacuum","Cordless stick vacuum with laser dust detection.",HOME_APPLIANCES,false
+"LEGO City Building Set","Buildable brick play set with minifigures.",TOYS,"CeraVe Moisturizing Cream","Hydrating face and body cream with ceramides.",BEAUTY,false
+"Trek Mountain Bike","Hardtail mountain bike with disc brakes.",SPORTS_OUTDOORS,"DK Illustrated Cookbook","Step-by-step cookbook with photography.",BOOKS_MEDIA,false
+"Dell XPS 13 Laptop","Ultraportable laptop with Intel Core Ultra.",COMPUTERS,"Barilla Spaghetti Pasta","Durum-wheat semolina spaghetti.",GROCERY,false
+"Apple Watch Series 9","Smartwatch with always-on display and ECG.",WEARABLES,"Coleman Camping Tent","Weatherproof dome tent with easy setup.",SPORTS_OUTDOORS,false
+"GoPro HERO12 Black","Waterproof 5.3K action camera.",PHOTOGRAPHY,"Chanel No. 5 Perfume","Iconic floral aldehyde eau de parfum.",BEAUTY,false
+"Anker Power Bank 20000mAh","High-capacity portable charger.",ACCESSORIES,"LEGO City Building Set","Buildable brick play set with minifigures.",TOYS,false

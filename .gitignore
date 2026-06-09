@@ -1,0 +1,10 @@
+# Binaries
+/dedup
+/bin/
+
+# Go build/test artifacts
+*.out
+*.test
+
+# Env
+.env

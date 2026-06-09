@@ -1,0 +1,7 @@
+# oapi-codegen config for the server side: types/models only.
+package: openapi
+output: types.gen.go
+generate:
+  models: true
+output-options:
+  skip-prune: true

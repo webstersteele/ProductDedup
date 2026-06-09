@@ -1,0 +1,9 @@
+# oapi-codegen config for the client side: typed HTTP client + models, for use
+# in tests against a running (or httptest) product-dedup server.
+package: client
+output: client.gen.go
+generate:
+  models: true
+  client: true
+output-options:
+  skip-prune: true

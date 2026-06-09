@@ -1,0 +1,189 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "product-dedup API",
+    "version": "1.0.0",
+    "description": "Semantic product de-duplication using OpenAI embeddings stored in Postgres (pgvector). Products are compared by cosine similarity."
+  },
+  "paths": {
+    "/products/check": {
+      "post": {
+        "operationId": "checkProduct",
+        "summary": "Check for duplicates",
+        "description": "Reports whether a similar product already exists, without storing the incoming product.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/ProductRequest" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Lookup result (duplicate may be true or false).",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/CheckResponse" }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request body (e.g. missing title).",
+            "content": {
+              "application/json": { "schema": { "$ref": "#/components/schemas/Error" } }
+            }
+          },
+          "502": {
+            "description": "Embedding the product via OpenAI failed.",
+            "content": {
+              "application/json": { "schema": { "$ref": "#/components/schemas/Error" } }
+            }
+          },
+          "500": {
+            "description": "Similarity lookup failed.",
+            "content": {
+              "application/json": { "schema": { "$ref": "#/components/schemas/Error" } }
+            }
+          }
+        }
+      }
+    },
+    "/products": {
+      "post": {
+        "operationId": "createProduct",
+        "summary": "Add a product",
+        "description": "Stores a product unless a similar one already exists, in which case it returns 409 with the conflicting matches instead of inserting.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/ProductRequest" }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Product created.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/CreateResponse" }
+              }
+            }
+          },
+          "409": {
+            "description": "A similar product already exists; nothing was inserted.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ConflictResponse" }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request body (e.g. missing title).",
+            "content": {
+              "application/json": { "schema": { "$ref": "#/components/schemas/Error" } }
+            }
+          },
+          "502": {
+            "description": "Embedding the product via OpenAI failed.",
+            "content": {
+              "application/json": { "schema": { "$ref": "#/components/schemas/Error" } }
+            }
+          },
+          "500": {
+            "description": "Similarity lookup or insert failed.",
+            "content": {
+              "application/json": { "schema": { "$ref": "#/components/schemas/Error" } }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ProductRequest": {
+        "type": "object",
+        "required": ["title"],
+        "properties": {
+          "title": { "type": "string", "example": "Apple iPhone 15 Pro 256 GB" },
+          "category": { "$ref": "#/components/schemas/Category" },
+          "description": { "type": "string", "example": "A17 Pro titanium, 256 gigabytes of storage" },
+          "threshold": {
+            "type": "number",
+            "format": "double",
+            "description": "Cosine similarity (0-1) at or above which a product counts as a duplicate. Defaults to 0.85 when omitted or <= 0.",
+            "example": 0.85
+          }
+        }
+      },
+      "Match": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "title": { "type": "string" },
+          "category": { "$ref": "#/components/schemas/Category" },
+          "description": { "type": "string" },
+          "score": {
+            "type": "number",
+            "format": "double",
+            "description": "Cosine similarity to the queried product (1.0 == identical)."
+          }
+        }
+      },
+      "CheckResponse": {
+        "type": "object",
+        "properties": {
+          "duplicate": { "type": "boolean" },
+          "threshold": { "type": "number", "format": "double" },
+          "matches": {
+            "type": "array",
+            "items": { "$ref": "#/components/schemas/Match" }
+          }
+        }
+      },
+      "CreateResponse": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer", "example": 21 }
+        }
+      },
+      "ConflictResponse": {
+        "type": "object",
+        "properties": {
+          "similar": {
+            "type": "array",
+            "items": { "$ref": "#/components/schemas/Match" }
+          }
+        }
+      },
+      "Category": {
+        "type": "string",
+        "description": "High-level product category. When supplied, similarity search is heuristically pre-filtered to this category.",
+        "enum": [
+          "ELECTRONICS",
+          "COMPUTERS",
+          "MOBILE_DEVICES",
+          "AUDIO",
+          "GAMING",
+          "PHOTOGRAPHY",
+          "WEARABLES",
+          "HOME_APPLIANCES",
+          "ACCESSORIES",
+          "CLOTHING",
+          "BEAUTY",
+          "GROCERY",
+          "TOYS",
+          "SPORTS_OUTDOORS",
+          "BOOKS_MEDIA",
+          "OTHER"
+        ]
+      },
+      "Error": {
+        "type": "object",
+        "properties": { "error": { "type": "string" } }
+      }
+    }
+  }
+}
